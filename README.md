@@ -1,208 +1,126 @@
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=2800&pause=900&color=7F5AF0&center=true&vCenter=true&width=760&lines=Computer+Science+Student;AI+%26+Full+Stack+Development;Problem+Solver+%7C+Tech+Enthusiast;Building+Projects+%26+Learning+by+Doing" alt="Typing SVG" />
+# 👋 Hi, I'm Tanisha Thakur!
 
-<a href="https://github.com/Tanisha-crypto">
-<img src="https://img.shields.io/badge/GitHub-Tanisha--crypto-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-&nbsp;
-<a href="https://www.linkedin.com/in/tanisha-0798512a9/">
-<img src="https://img.shields.io/badge/LinkedIn-Tanisha-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+### Aspiring Cloud & Data Engineer | AWS | SQL | Python | Problem Solving
 
-</div>
+🎓 Computer Science Student | 2027 Graduate  
+☁️ Passionate about Cloud Computing, Data Engineering, and building practical technology solutions.
 
----
+I enjoy working with data, exploring cloud technologies, and developing applications that solve real-world problems. I believe in learning by building, experimenting, and continuously improving my technical skills.
 
-## 👩‍💻 About Me
-
-🎓 **Computer Science Student** with an interest in building practical software and exploring Artificial Intelligence.
-
-💡 Interested in **AI, Full Stack Development, problem solving, and technology**.
-
-🚀 Currently building and exploring projects around:
-- Artificial Intelligence
-- Natural Language Processing
-- Full Stack / Web Development
-- Collaborative applications
-- Developer utilities
-
-> I learn by building — turning ideas into projects, experimenting with technologies, and continuously improving my development skills.
+- ☁️ Exploring **AWS Cloud Services and Data Engineering**
+- 🔄 Building ETL pipelines and data analytics solutions
+- 🗄️ Working with SQL, databases, and data warehousing
+- 💻 Practicing Data Structures & Algorithms in C++
+- 🚀 Interested in Cloud Engineering, AWS, and Data Engineering opportunities
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Technical Skills
 
-<div align="center">
+**Programming Languages**
 
-### Languages
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-<img src="https://skillicons.dev/icons?i=cpp,python,js,html,css" />
+**Cloud & Data Engineering**
 
-### Development & Databases
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![S3](https://img.shields.io/badge/Amazon_S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white)
+![Glue](https://img.shields.io/badge/AWS_Glue-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Athena](https://img.shields.io/badge/Amazon_Athena-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![QuickSight](https://img.shields.io/badge/QuickSight-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
 
-<img src="https://skillicons.dev/icons?i=react,nodejs,mongodb,socketio" />
+**Databases & Development**
 
-### Tools
-
-<img src="https://skillicons.dev/icons?i=git,github" />
-
-</div>
-
----
-
-## 🚀 What I'm Building
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🤖 Resume Analyzer
-
-AI-powered resume analysis using **NLP and LLM APIs**.
-
-**Focus**
-- Resume analysis
-- NLP
-- LLM APIs
-
-<a href="https://github.com/Tanisha-crypto/Resume_Analyzer">
-<img src="https://img.shields.io/badge/Repository-7F5AF0?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</td>
-
-<td width="50%" valign="top">
-
-### 🧠 Recovery AI
-
-An AI-focused project exploring intelligent technology and user-oriented solutions.
-
-<a href="https://github.com/Tanisha-crypto/Recovery-AI">
-<img src="https://img.shields.io/badge/Repository-2CB67D?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-### 🎨 Collaborative Whiteboard
-
-A **full-stack real-time collaborative application** featuring a shared whiteboard and synchronized code editor.
-
-**Built with**
-
-`React` `Node.js` `MongoDB` `Socket.IO`
-
-<a href="https://github.com/Tanisha-crypto/Collaborative-whiteboard">
-<img src="https://img.shields.io/badge/Repository-7F5AF0?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</td>
-
-<td width="50%" valign="top">
-
-### 🌦️ Weather Detection
-
-A web project focused on weather detection and presentation through a browser-based interface.
-
-**Technology**
-
-`HTML`
-
-<a href="https://github.com/Tanisha-crypto/Weather_Detection">
-<img src="https://img.shields.io/badge/Repository-2CB67D?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</td>
-</tr>
-</table>
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 ---
 
-## 📂 More Projects
+## 🚀 Featured Projects
 
-<details>
-<summary><b>Explore my repositories</b></summary>
+### ☁️ 1. E-commerce Data Analytics | AWS Data Engineering
 
-<br>
+[![Repo](https://img.shields.io/badge/GitHub-View_Project-black?style=flat&logo=github)](https://github.com/Tanisha-crypto/Ecommerce-Data-Analytics)
 
-| Project | Language / Technology |
-| :--- | :---: |
-| 🔐 **PyPwdChecker** | TeX |
-| 📑 **PDF Form Filler & Merger** | Python |
-| 🧠 **kodekaleesh-2025** | Python |
-| 🌦️ **Weather Detection** | HTML |
-| 🎨 **Collaborative Whiteboard** | JavaScript |
-| 🔑 **Random Password Generator** | CSS |
-| 🌱 **Learning Path** | JavaScript |
-| 🤖 **Recovery AI** | JavaScript |
-| 💼 **Tanisha Portfolio** | HTML |
-| 🎨 **NovaTech** | CSS |
-| 🍔 **Food-Flex** | HTML |
-| 🌓 **Theme-Changer** | CSS |
-| 🧮 **Calculator** | HTML |
-| 🎯 **Guess Number** | HTML |
-| 🗳️ **Voting System** | JavaScript |
-| ✊ **Rock-Paper-Scissor** | HTML |
+An end-to-end e-commerce analytics project built using AWS services to transform raw data into meaningful business insights.
 
-</details>
+**Key Highlights**
+- Amazon S3 for data storage.
+- AWS Glue and PySpark for ETL and data transformation.
+- Amazon Athena for SQL-based analytics.
+- Fact and dimension tables for data warehouse modeling.
+- Amazon QuickSight for interactive dashboards.
 
----
+**Tech:** AWS S3 | AWS Glue | PySpark | Athena | SQL | QuickSight
 
-## 📊 GitHub
+### 🤖 2. Resume Analyzer | Full Stack Development
 
-<div align="center">
+[![Repo](https://img.shields.io/badge/GitHub-View_Project-black?style=flat&logo=github)](https://github.com/Tanisha-crypto/Resume_Analyzer)
 
-<a href="https://github.com/Tanisha-crypto">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Tanisha-crypto&show_icons=true&hide_border=true&theme=transparent&rank_icon=github&include_all_commits=true" />
-</a>
+A web application that analyzes candidate resumes against job requirements and provides skill-based matching insights.
 
-<a href="https://github.com/Tanisha-crypto">
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tanisha-crypto&layout=compact&hide_border=true&theme=transparent" />
-</a>
+**Key Highlights**
+- Resume parsing and skill extraction.
+- Job posting and candidate management.
+- Resume-to-job matching scores.
+- Full-stack application development.
 
-<br><br>
+**Tech:** Python | FastAPI | React | PostgreSQL | SQL
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Tanisha-crypto&hide_border=true&theme=transparent" />
+### 🎨 3. Collaborative Whiteboard
 
-</div>
+[![Repo](https://img.shields.io/badge/GitHub-Explore_Repository-black?style=flat&logo=github)](https://github.com/Tanisha-crypto/Collaborative-whiteboard)
+
+A collaborative application featuring a shared whiteboard and synchronized code editor.
+
+**Tech:** React | Node.js | MongoDB | Socket.IO
+
+*This repository is a forked project.*
 
 ---
 
-## 🐍 Contribution Graph
+## 🏆 Leadership & Activities
 
-<div align="center">
+**President — AlgoZenith Technical Club**
 
-<img src="https://raw.githubusercontent.com/Tanisha-crypto/Tanisha-crypto/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" width="90%"/>
-
-</div>
-
----
-
-## 👥 Leadership
-
-### 🏆 President — AlgoZenith Technical Club
-
-Leading technical initiatives and coding activities while encouraging problem solving,
-collaboration, and technical learning.
+- Leading technical initiatives and coding activities.
+- Encouraging collaborative learning and problem-solving.
+- Supporting a technical community focused on continuous growth.
 
 ---
 
-## 🌐 Connect With Me
+## 📊 GitHub Statistics
 
-<div align="center">
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Tanisha-crypto&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tanisha-crypto&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+</p>
 
-<a href="https://github.com/Tanisha-crypto">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-&nbsp;
-<a href="https://www.linkedin.com/in/tanisha-0798512a9/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Tanisha-crypto&theme=tokyonight&hide_border=true" />
+</p>
 
-<br><br>
+---
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F5AF0,100:2CB67D&height=120&section=footer" width="100%"/>
+## 🤝 Let's Connect!
 
-</div>
+I'm always interested in connecting with developers, learning from experienced professionals, and exploring new opportunities.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/tanisha-0798512a9)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/Tanisha-crypto)
+
+---
+
+<p align="center">
+  <i>"Learning by building. Growing by solving. Creating with purpose."</i>
+</p>
+
+<p align="center">
+  ⭐ Thanks for visiting my profile! 
+</p>
