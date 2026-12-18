@@ -1,289 +1,244 @@
-&#x20;\<div align="center">
+<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&height=280&color=0:050014,20:24005C,50:7200CA,80:0077FF,100:00E5FF&text=TANISHA%20THAKUR&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=☁%20CLOUD%20ENGINEERING%20%7C%20AWS%20%7C%20DATA%20ANALYTICS&descSize=15&descAlignY=58&animation=twinkling](https://capsule-render.vercel.app/api?type=waving\&height=280\&color=0:050014,20:24005C,50:7200CA,80:0077FF,100:00E5FF\&text=TANISHA%20THAKUR\&fontSize=55\&fontColor=FFFFFF\&fontAlignY=38\&desc=☁%20CLOUD%20ENGINEERING%20%7C%20AWS%20%7C%20DATA%20ANALYTICS\&descSize=15\&descAlignY=58\&animation=twinkling)" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:090014,25:24105A,55:6425B8,80:087CA7,100:00D4FF&text=TANISHA%20THAKUR&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=CLOUD%20%7C%20AWS%20%7C%20DATA%20ENGINEERING&descAlignY=58&descSize=16&animation=twinkling" width="100%" alt="Tanisha - Cloud Data Engineering"/>
 
-\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&duration=2500&pause=800&color=00E5FF&center=true&vCenter=true&width=850&lines=WELCOME+TO+MY+DIGITAL+UNIVERSE+%F0%9F%8C%8C;CLOUD+%7C+DATA+%7C+INNOVATION;BUILDING+WITH+AWS+AND+PYTHON;TURNING+DATA+INTO+INSIGHTS+%E2%9C%A8](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=700\&size=19\&duration=2500\&pause=800\&color=00E5FF\&center=true\&vCenter=true\&width=850\&lines=WELCOME+TO+MY+DIGITAL+UNIVERSE+%F0%9F%8C%8C;CLOUD+%7C+DATA+%7C+INNOVATION;BUILDING+WITH+AWS+AND+PYTHON;TURNING+DATA+INTO+INSIGHTS+%E2%9C%A8)" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2600&pause=900&color=00D4FF&center=true&vCenter=true&width=760&lines=Cloud+%26+AWS+Enthusiast;Aspiring+Cloud+Data+Engineer;Building+with+Python%2C+SQL+%26+AWS;Learning.+Building.+Growing." alt="Animated introduction"/>
 
-\<br/>
+<br/>
 
-\<img src="[https://img.shields.io/badge/Cloud%20Enthusiast-7B2FF7?style=for-the-badge&logo=icloud&logoColor=white](https://img.shields.io/badge/Cloud%20Enthusiast-7B2FF7?style=for-the-badge\&logo=icloud\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/AWS%20Explorer-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white](https://img.shields.io/badge/AWS%20Explorer-FF9900?style=for-the-badge\&logo=amazonaws\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/Data%20Engineering-00C9FF?style=for-the-badge&logo=databricks&logoColor=white](https://img.shields.io/badge/Data%20Engineering-00C9FF?style=for-the-badge\&logo=databricks\&logoColor=white)"/>
+<a href="https://github.com/Tanisha-crypto"><img src="https://img.shields.io/badge/GitHub-Tanisha--crypto-181717?style=for-the-badge&logo=github" alt="GitHub"/></a>
+<a href="https://www.linkedin.com/in/tanisha-0798512a9/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/></a>
+<a href="https://github.com/Tanisha-crypto?tab=repositories"><img src="https://img.shields.io/badge/Explore-Projects-8A2BE2?style=for-the-badge&logo=github" alt="Projects"/></a>
 
-\<br/>\<br/>
+<br/><br/>
 
-\<a href="[https://github.com/Tanisha-crypto](https://github.com/Tanisha-crypto)">\<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github)"/>\</a>
-\<a href="[https://www.linkedin.com/in/tanisha-0798512a9/](https://www.linkedin.com/in/tanisha-0798512a9/)">\<img src="[https://img.shields.io/badge/LinkedIn-Let](https://img.shields.io/badge/LinkedIn-Let)'s%20Connect-0A66C2?style=for-the-badge&logo=linkedin"/>\</a>
+<img src="https://img.shields.io/badge/CLOUD-00D4FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/DATA-8A2BE2?style=flat-square"/>
+<img src="https://img.shields.io/badge/INNOVATION-FF4FC3?style=flat-square"/>
 
-\</div>
+</div>
 
 ---
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=rect&height=3&color=0:00E5FF,50:8A2BE2,100\:FF00CC](https://capsule-render.vercel.app/api?type=rect\&height=3\&color=0:00E5FF,50:8A2BE2,100\:FF00CC)" width="100%"/>
+## ✦ ABOUT ME ✦
 
-# ✦ THE DEVELOPER BEHIND THE CODE ✦
+</div>
 
-\</div>
+<table>
+<tr>
+<td width="68%" valign="middle">
 
-\<table>
-\<tr>
-\<td width="65%" valign="middle">
+Hi, I'm **Tanisha Thakur** — a developer interested in cloud computing, AWS and data engineering.
 
-### Hey, I'm Tanisha! 👋
+- ☁️ Exploring AWS and cloud technologies.
+- 📊 Building ETL and data analytics projects.
+- 💻 Working with C++, Python, SQL and PL/SQL.
+- 🧰 Exploring PySpark, FastAPI and React.
+- 🌱 Continuously learning and improving my problem-solving skills.
 
-I'm a developer passionate about building technology-driven solutions and exploring the world of cloud computing.
+**My approach:** Learn deeply. Build practically. Grow consistently.
 
-☁️ Exploring AWS and Cloud Data Engineering.
+</td>
+<td width="32%" align="center" valign="middle">
 
-📊 Building ETL pipelines and analytics solutions.
+<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="190" alt="Developer coding animation"/>
 
-💻 Working with C++, Python, SQL and PL/SQL.
+</td>
+</tr>
+</table>
 
-🚀 Interested in scalable cloud solutions and software development.
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:00D4FF,50:8A2BE2,100:FF4FC3" width="100%" alt="Neon divider"/>
+</div>
 
-🧩 Continuously improving my problem-solving skills.
+<div align="center">
 
-**My philosophy:** Learn deeply. Build practically. Grow consistently.
+## ⚡ TECHNOLOGY UNIVERSE
 
-\</td>
-\<td width="35%" align="center" valign="middle">
+### Programming
+<img src="https://skillicons.dev/icons?i=cpp,python&theme=dark" alt="C++ and Python"/>
 
-\<img src="[https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif](https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif)" width="190"/>
-
-\<img src="[https://img.shields.io/badge/STATUS-LEARNING%20%26%20BUILDING-8A2BE2?style=for-the-badge](https://img.shields.io/badge/STATUS-LEARNING%20%26%20BUILDING-8A2BE2?style=for-the-badge)"/>
-
-\</td>
-\</tr>
-\</table>
-
-\<br/>
-
-\<div align="center">
-
-\<img src="[https://capsule-render.vercel.app/api?type=rect&height=3&color=0\:FF00CC,50:8A2BE2,100:00E5FF](https://capsule-render.vercel.app/api?type=rect\&height=3\&color=0\:FF00CC,50:8A2BE2,100:00E5FF)" width="100%"/>
-
-# ⚡ MY TECHNOLOGY UNIVERSE
-
-### Languages
-
-\<img src="[https://skillicons.dev/icons?i=cpp,python&theme=dark](https://skillicons.dev/icons?i=cpp,python\&theme=dark)" />
-
-\<img src="[https://img.shields.io/badge/SQL-00758F?style=for-the-badge&logo=postgresql&logoColor=white](https://img.shields.io/badge/SQL-00758F?style=for-the-badge\&logo=postgresql\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/PL%2FSQL-F80000?style=for-the-badge&logo=oracle&logoColor=white](https://img.shields.io/badge/PL%2FSQL-F80000?style=for-the-badge\&logo=oracle\&logoColor=white)"/>
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL"/>
+<img src="https://img.shields.io/badge/PL%2FSQL-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="PL/SQL"/>
 
 ### Cloud & AWS
+<img src="https://skillicons.dev/icons?i=aws&theme=dark" alt="AWS"/>
 
-\<img src="[https://skillicons.dev/icons?i=aws&theme=dark](https://skillicons.dev/icons?i=aws\&theme=dark)"/>
+<img src="https://img.shields.io/badge/Amazon%20S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white" alt="Amazon S3"/>
+<img src="https://img.shields.io/badge/AWS%20Glue-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS Glue"/>
+<img src="https://img.shields.io/badge/Amazon%20Athena-8A2BE2?style=for-the-badge&logo=amazonaws&logoColor=white" alt="Amazon Athena"/>
+<img src="https://img.shields.io/badge/QuickSight-00A1E0?style=for-the-badge&logo=amazonaws&logoColor=white" alt="Amazon QuickSight"/>
 
-\<img src="[https://img.shields.io/badge/Amazon%20S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white](https://img.shields.io/badge/Amazon%20S3-569A31?style=for-the-badge\&logo=amazons3\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/AWS%20Glue-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white](https://img.shields.io/badge/AWS%20Glue-FF9900?style=for-the-badge\&logo=amazonaws\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/Amazon%20Athena-8A2BE2?style=for-the-badge&logo=amazonaws&logoColor=white](https://img.shields.io/badge/Amazon%20Athena-8A2BE2?style=for-the-badge\&logo=amazonaws\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/QuickSight-00A1E0?style=for-the-badge&logo=amazonaws&logoColor=white](https://img.shields.io/badge/QuickSight-00A1E0?style=for-the-badge\&logo=amazonaws\&logoColor=white)"/>
+### Data & Development
+<img src="https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" alt="PySpark"/>
+<img src="https://img.shields.io/badge/ETL%20Pipelines-7B2FF7?style=for-the-badge" alt="ETL"/>
+<img src="https://img.shields.io/badge/Data%20Analytics-00A98F?style=for-the-badge" alt="Data analytics"/>
+<img src="https://skillicons.dev/icons?i=react,fastapi,git,github,vscode&theme=dark" alt="React, FastAPI, Git, GitHub and VS Code"/>
 
-### Data Engineering & Analytics
+</div>
 
-\<img src="[https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white](https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge\&logo=apachespark\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/ETL%20Pipelines-7B2FF7?style=for-the-badge](https://img.shields.io/badge/ETL%20Pipelines-7B2FF7?style=for-the-badge)"/>
-\<img src="[https://img.shields.io/badge/Data%20Warehousing-0078D4?style=for-the-badge](https://img.shields.io/badge/Data%20Warehousing-0078D4?style=for-the-badge)"/>
-\<img src="[https://img.shields.io/badge/Data%20Analytics-00C9A7?style=for-the-badge](https://img.shields.io/badge/Data%20Analytics-00C9A7?style=for-the-badge)"/>
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:FF4FC3,50:8A2BE2,100:00D4FF" width="100%" alt="Neon divider"/>
+</div>
 
-### Development Tools
+<div align="center">
 
-\<img src="[https://skillicons.dev/icons?i=react,fastapi,git,github,vscode&theme=dark](https://skillicons.dev/icons?i=react,fastapi,git,github,vscode\&theme=dark)"/>
+## 🚀 FEATURED PROJECTS
+*Practical projects built while learning and exploring technology.*
 
-\</div>
+</div>
 
----
+<table>
+<tr>
+<td width="50%" valign="top">
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=rect&height=3&color=0:00E5FF,50:8A2BE2,100\:FF00CC](https://capsule-render.vercel.app/api?type=rect\&height=3\&color=0:00E5FF,50:8A2BE2,100\:FF00CC)" width="100%"/>
+### ☁️ E-commerce Data Analytics
 
-# 🚀 PROJECTS FROM MY UNIVERSE
+<img src="https://img.shields.io/badge/AWS-CLOUD%20DATA%20PROJECT-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS project"/>
 
-*Ideas transformed into practical solutions.*
+</div>
 
-\</div>
+An AWS-based analytics project for transforming e-commerce data and exploring business insights.
 
-\<table>
-\<tr>
-\<td width="50%" valign="top">
-
-\<div align="center">
-
-### ☁️ E-COMMERCE DATA ANALYTICS
-
-\<img src="[https://img.shields.io/badge/AWS-CLOUD%20PROJECT-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white](https://img.shields.io/badge/AWS-CLOUD%20PROJECT-FF9900?style=for-the-badge\&logo=amazonaws\&logoColor=white)"/>
-
-\</div>
-
-A cloud-based data analytics project using AWS services to process, organize and analyze e-commerce data.
-
-**Technologies**
+**Technology stack**
 
 `AWS S3` `AWS Glue` `PySpark` `Athena` `SQL` `QuickSight`
 
-**Key components**
-
-- ETL data processing.
-- Fact and dimension tables.
+**Project components**
+- ETL and data transformation.
+- Fact and dimension table modelling.
 - SQL analytical queries.
 - QuickSight dashboard.
 
-\<div align="center">
+<div align="center">
+<a href="https://github.com/Tanisha-crypto/Ecommerce-Data-Analytics"><img src="https://img.shields.io/badge/VIEW%20PROJECT-8A2BE2?style=for-the-badge&logo=github" alt="View E-commerce Data Analytics"/></a>
+</div>
 
-\<a href="[https://github.com/Tanisha-crypto/Ecommerce-Data-Analytics](https://github.com/Tanisha-crypto/Ecommerce-Data-Analytics)">
-\<img src="[https://img.shields.io/badge/EXPLORE%20PROJECT-7B2FF7?style=for-the-badge&logo=github](https://img.shields.io/badge/EXPLORE%20PROJECT-7B2FF7?style=for-the-badge\&logo=github)"/>
-\</a>
+</td>
+<td width="50%" valign="top">
 
-\</div>
+<div align="center">
 
-\</td>
-\<td width="50%" valign="top">
+### 🤖 Resume Analyzer
 
-\<div align="center">
+<img src="https://img.shields.io/badge/FULL%20STACK-PROJECT-00A5FF?style=for-the-badge&logo=react&logoColor=white" alt="Full stack project"/>
 
-### 🤖 RESUME ANALYZER
+</div>
 
-\<img src="[https://img.shields.io/badge/FULL%20STACK-PROJECT-00C9FF?style=for-the-badge&logo=react&logoColor=white](https://img.shields.io/badge/FULL%20STACK-PROJECT-00C9FF?style=for-the-badge\&logo=react\&logoColor=white)"/>
+A web application that compares resumes with job requirements and provides relevant matching insights.
 
-\</div>
-
-A web application designed to compare resumes with job requirements and provide relevant matching insights.
-
-**Technologies**
+**Technology stack**
 
 `Python` `FastAPI` `SQL` `React`
 
-**Key components**
-
-- Resume analysis.
+**Project components**
+- Resume upload and analysis.
 - Job requirement comparison.
 - Skill matching.
 - Full-stack application.
 
-\<div align="center">
+<div align="center">
+<a href="https://github.com/Tanisha-crypto/Resume_Analyzer"><img src="https://img.shields.io/badge/VIEW%20PROJECT-00A5FF?style=for-the-badge&logo=github" alt="View Resume Analyzer"/></a>
+</div>
 
-\<a href="[https://github.com/Tanisha-crypto/Resume_Analyzer](https://github.com/Tanisha-crypto/Resume_Analyzer)">
-\<img src="[https://img.shields.io/badge/EXPLORE%20PROJECT-00A5FF?style=for-the-badge&logo=github](https://img.shields.io/badge/EXPLORE%20PROJECT-00A5FF?style=for-the-badge\&logo=github)"/>
-\</a>
+</td>
+</tr>
+</table>
 
-\</div>
+<div align="center">
 
-\</td>
-\</tr>
-\</table>
+<a href="https://github.com/Tanisha-crypto?tab=repositories"><img src="https://img.shields.io/badge/VIEW%20ALL%20REPOSITORIES-181717?style=for-the-badge&logo=github" alt="All repositories"/></a>
 
-\<div align="center">
+</div>
 
-\<a href="[https://github.com/Tanisha-crypto?tab=repositories](https://github.com/Tanisha-crypto?tab=repositories)">
-\<img src="[https://img.shields.io/badge/EXPLORE%20ALL%20REPOSITORIES-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/EXPLORE%20ALL%20REPOSITORIES-181717?style=for-the-badge\&logo=github)"/>
-\</a>
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:00D4FF,50:8A2BE2,100:FF4FC3" width="100%" alt="Neon divider"/>
+</div>
 
-\</div>
+<div align="center">
 
----
+## 📊 GITHUB ANALYTICS
 
-\<div align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=Tanisha-crypto&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D4FF&icon_color=BC8CFF&text_color=FFFFFF" width="49%" alt="GitHub statistics"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tanisha-crypto&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D4FF&text_color=FFFFFF&langs_count=8" width="49%" alt="Most used languages"/>
 
-\<img src="[https://capsule-render.vercel.app/api?type=rect&height=3&color=0\:FF00CC,50:8A2BE2,100:00E5FF](https://capsule-render.vercel.app/api?type=rect\&height=3\&color=0\:FF00CC,50:8A2BE2,100:00E5FF)" width="100%"/>
+<br/><br/>
 
-# 📊 MY GITHUB IN NUMBERS
+<img src="https://streak-stats.demolab.com?user=Tanisha-crypto&theme=tokyonight&hide_border=true&background=0D1117&ring=BC8CFF&fire=FF4FC3&currStreakLabel=00D4FF" width="80%" alt="GitHub contribution streak"/>
 
-*Every contribution is another step forward.*
+<br/><br/>
 
-\<img src="[https://github-readme-stats.vercel.app/api?username=Tanisha-crypto&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00E5FF&icon_color=BC8CFF&text_color=FFFFFF&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Tanisha-crypto\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=00E5FF\&icon_color=BC8CFF\&text_color=FFFFFF\&rank_icon=github)" width="49%"/>
-\<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Tanisha-crypto&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00E5FF&text_color=FFFFFF](https://github-readme-stats.vercel.app/api/top-langs/?username=Tanisha-crypto\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=00E5FF\&text_color=FFFFFF)" width="49%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Tanisha-crypto&bg_color=0D1117&color=00D4FF&line=8A2BE2&point=FF4FC3&area=true&hide_border=true&custom_title=MY%20CONTRIBUTION%20JOURNEY" width="100%" alt="GitHub contribution activity graph"/>
 
-\<br/>\<br/>
+</div>
 
-\<img src="[https://streak-stats.demolab.com?user=Tanisha-crypto&theme=tokyonight&hide_border=true&background=0D1117&ring=BC8CFF&fire=FF00CC&currStreakLabel=00E5FF](https://streak-stats.demolab.com?user=Tanisha-crypto\&theme=tokyonight\&hide_border=true\&background=0D1117\&ring=BC8CFF\&fire=FF00CC\&currStreakLabel=00E5FF)" width="80%"/>
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:FF4FC3,50:8A2BE2,100:00D4FF" width="100%" alt="Neon divider"/>
+</div>
 
-\<br/>\<br/>
+<div align="center">
 
-### 🌌 CONTRIBUTION ACTIVITY
+## 🎯 CURRENT FOCUS
 
-\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Tanisha-crypto&bg_color=0D1117&color=00E5FF&line=8A2BE2&point=FF00CC&area=true&hide_border=true&custom_title=MY%20CODING%20JOURNEY](https://github-readme-activity-graph.vercel.app/graph?username=Tanisha-crypto\&bg_color=0D1117\&color=00E5FF\&line=8A2BE2\&point=FF00CC\&area=true\&hide_border=true\&custom_title=MY%20CODING%20JOURNEY)" width="100%"/>
+</div>
 
-\</div>
+<table>
+<tr>
+<td align="center" width="33%">
 
----
+### ☁️ CLOUD
 
-\<div align="center">
+Advanced AWS services
 
-\<img src="[https://capsule-render.vercel.app/api?type=rect&height=3&color=0:00E5FF,50:8A2BE2,100\:FF00CC](https://capsule-render.vercel.app/api?type=rect\&height=3\&color=0:00E5FF,50:8A2BE2,100\:FF00CC)" width="100%"/>
+Cloud data engineering
 
-# 🎯 WHAT'S NEXT?
+</td>
+<td align="center" width="33%">
 
-*My current learning trajectory*
+### 📊 DATA
 
-\</div>
+SQL & PL/SQL
 
-\<table>
-\<tr>
-\<td align="center" width="33%">
+ETL and data pipelines
 
-☁️
+</td>
+<td align="center" width="33%">
 
-**CLOUD**
+### 💻 DEVELOPMENT
 
-Advanced AWS
+DSA with C++
 
-Cloud Architecture
+Problem solving
 
-\</td>
-\<td align="center" width="33%">
+</td>
+</tr>
+</table>
 
-📊
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:00D4FF,50:8A2BE2,100:FF4FC3" width="100%" alt="Neon divider"/>
+</div>
 
-**DATA**
+<div align="center">
 
-ETL & Pipelines
+## 🤝 LET'S CONNECT
 
-SQL & Analytics
+I'm always happy to connect with developers, exchange ideas and explore opportunities in cloud and data engineering.
 
-\</td>
-\<td align="center" width="33%">
+<a href="https://github.com/Tanisha-crypto"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" alt="GitHub"/></a>
+<a href="https://www.linkedin.com/in/tanisha-0798512a9/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/></a>
 
-💻
+<br/><br/>
 
-**DEVELOPMENT**
+<img src="https://komarev.com/ghpvc/?username=Tanisha-crypto&style=for-the-badge&color=8A2BE2&label=PROFILE+VIEWS" alt="Profile views"/>
 
-DSA & C++
+<br/><br/>
 
-Problem Solving
+**“Keep learning. Keep building. Keep growing.”**
 
-\</td> \</tr> \</table>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=160&section=footer&color=0:050014,30:24105A,65:6425B8,100:00D4FF&animation=twinkling" width="100%" alt="Animated neon footer"/>
 
----
-
-\<div align="center">
-
-# 🤝 LET'S BUILD SOMETHING GREAT
-
-Interested in Cloud, AWS, Data Engineering or software development?
-
-Let's connect, collaborate and learn together.
-
-\<a href="[https://github.com/Tanisha-crypto](https://github.com/Tanisha-crypto)">
-\<img src="[https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
-\</a>
-\<a href="[https://www.linkedin.com/in/tanisha-0798512a9/](https://www.linkedin.com/in/tanisha-0798512a9/)">
-\<img src="[https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
-\</a>
-
-\<br/>\<br/>
-
-\<img src="[https://komarev.com/ghpvc/?username=Tanisha-crypto&style=for-the-badge&color=8A2BE2&label=PROFILE+VISITORS](https://komarev.com/ghpvc/?username=Tanisha-crypto\&style=for-the-badge\&color=8A2BE2\&label=PROFILE+VISITORS)"/>
-
-\<br/>\<br/>
-
-### ✨ KEEP EXPLORING. KEEP CREATING. KEEP GROWING.
-
-*"The future belongs to those who keep building."*
-
-\<img src="[https://capsule-render.vercel.app/api?type=waving&height=170&section=footer&color=0:050014,30:24005C,60:7200CA,100:00E5FF&animation=twinkling](https://capsule-render.vercel.app/api?type=waving\&height=170\&section=footer\&color=0:050014,30:24005C,60:7200CA,100:00E5FF\&animation=twinkling)" width="100%"/>
-
-\</div>
+</div>
