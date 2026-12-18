@@ -1,126 +1,50 @@
-# 👋 Hi, I'm Tanisha Thakur!
+<!-- 1. Stats & Most Used Languages (side by side) -->
+<div align="center">
+  <img height="180em" src="https://github-stats-extended.vercel.app/api?username=Tanisha-crypto&show_icons=true&theme=dracula&include_all_commits=true&count_private=true" />
+  <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Tanisha-crypto&layout=compact&langs_count=7&theme=dracula" />
+</div>
 
-### Aspiring Cloud & Data Engineer | AWS | SQL | Python | Problem Solving
+<br/>
 
-🎓 Computer Science Student | 2027 Graduate  
-☁️ Passionate about Cloud Computing, Data Engineering, and building practical technology solutions.
+<!-- 2. Tech Stack Icons (matching your Data & Cloud stack — edit as needed) -->
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=python,mysql,aws,git,github,vscode" alt="Tech Stack" />
+</div>
 
-I enjoy working with data, exploring cloud technologies, and developing applications that solve real-world problems. I believe in learning by building, experimenting, and continuously improving my technical skills.
+<br/>
 
-- ☁️ Exploring **AWS Cloud Services and Data Engineering**
-- 🔄 Building ETL pipelines and data analytics solutions
-- 🗄️ Working with SQL, databases, and data warehousing
-- 💻 Practicing Data Structures & Algorithms in C++
-- 🚀 Interested in Cloud Engineering, AWS, and Data Engineering opportunities
+<!-- 3. Social Media Icons (replace the href URLs with your own links) -->
+<div align="center">
+  <a href="https://linkedin.com/in/YOUR_LINKEDIN" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://twitter.com/YOUR_TWITTER" target="_blank">
+    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" />
+  </a>
+  <a href="https://discord.com/users/YOUR_DISCORD_ID" target="_blank">
+    <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
+  </a>
+  <a href="https://youtube.com/@YOUR_YOUTUBE" target="_blank">
+    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
+  </a>
+</div>
 
----
+<br/>
 
-## 🛠️ Technical Skills
+<!-- 4. Animated Contribution Snake (auto-updates daily via GitHub Actions) -->
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tanisha-crypto/Tanisha-crypto/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Tanisha-crypto/Tanisha-crypto/output/github-snake.svg" />
+    <img alt="github-snake" src="https://raw.githubusercontent.com/Tanisha-crypto/Tanisha-crypto/output/github-snake-dark.svg" />
+  </picture>
+</div>
 
-**Programming Languages**
+<br/>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-**Cloud & Data Engineering**
-
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-![S3](https://img.shields.io/badge/Amazon_S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white)
-![Glue](https://img.shields.io/badge/AWS_Glue-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Athena](https://img.shields.io/badge/Amazon_Athena-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-![QuickSight](https://img.shields.io/badge/QuickSight-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
-
-**Databases & Development**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
----
-
-## 🚀 Featured Projects
-
-### ☁️ 1. E-commerce Data Analytics | AWS Data Engineering
-
-[![Repo](https://img.shields.io/badge/GitHub-View_Project-black?style=flat&logo=github)](https://github.com/Tanisha-crypto/Ecommerce-Data-Analytics)
-
-An end-to-end e-commerce analytics project built using AWS services to transform raw data into meaningful business insights.
-
-**Key Highlights**
-- Amazon S3 for data storage.
-- AWS Glue and PySpark for ETL and data transformation.
-- Amazon Athena for SQL-based analytics.
-- Fact and dimension tables for data warehouse modeling.
-- Amazon QuickSight for interactive dashboards.
-
-**Tech:** AWS S3 | AWS Glue | PySpark | Athena | SQL | QuickSight
-
-### 🤖 2. Resume Analyzer | Full Stack Development
-
-[![Repo](https://img.shields.io/badge/GitHub-View_Project-black?style=flat&logo=github)](https://github.com/Tanisha-crypto/Resume_Analyzer)
-
-A web application that analyzes candidate resumes against job requirements and provides skill-based matching insights.
-
-**Key Highlights**
-- Resume parsing and skill extraction.
-- Job posting and candidate management.
-- Resume-to-job matching scores.
-- Full-stack application development.
-
-**Tech:** Python | FastAPI | React | PostgreSQL | SQL
-
-### 🎨 3. Collaborative Whiteboard
-
-[![Repo](https://img.shields.io/badge/GitHub-Explore_Repository-black?style=flat&logo=github)](https://github.com/Tanisha-crypto/Collaborative-whiteboard)
-
-A collaborative application featuring a shared whiteboard and synchronized code editor.
-
-**Tech:** React | Node.js | MongoDB | Socket.IO
-
-*This repository is a forked project.*
-
----
-
-## 🏆 Leadership & Activities
-
-**President — AlgoZenith Technical Club**
-
-- Leading technical initiatives and coding activities.
-- Encouraging collaborative learning and problem-solving.
-- Supporting a technical community focused on continuous growth.
-
----
-
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Tanisha-crypto&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tanisha-crypto&layout=compact&theme=tokyonight&hide_border=true" height="165" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Tanisha-crypto&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
-## 🤝 Let's Connect!
-
-I'm always interested in connecting with developers, learning from experienced professionals, and exploring new opportunities.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/tanisha-0798512a9)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/Tanisha-crypto)
-
----
-
-<p align="center">
-  <i>"Learning by building. Growing by solving. Creating with purpose."</i>
-</p>
-
-<p align="center">
-  ⭐ Thanks for visiting my profile! 
-</p>
+<!-- 5. Spotify Now Playing Card (replace YOUR_SPOTIFY_UID after step 3 below) -->
+<div align="center">
+  <a href="https://open.spotify.com/">
+    <img src="https://spotify-github-profile.onrender.com/card?uid=YOUR_SPOTIFY_UID&theme=elite" alt="Spotify Now Playing" />
+  </a>
+</div>
